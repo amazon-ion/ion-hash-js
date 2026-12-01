@@ -30,7 +30,7 @@
     "intern": "^4.10.1",
     "ion-js": "^5.2.0",
     "typedoc": "^0.25.3",
-    "typedoc-plugin-no-inherit": "^1.4.0",
+    "typedoc-plugin-no-inherit": "~1.4.0",
     "typescript": "^5.2.2"
   },
   "peerDependencies": {
